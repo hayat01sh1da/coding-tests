@@ -11,20 +11,16 @@ on:
       - .github/actions/setup-python/action.yml
       - .github/workflows/ci--python.yml
       - .python-version
-      - requirements.txt
-      - requirements.lock
-      - pyproject.toml
-      - python/run_unittests.sh
+      - python/requirements.txt
+      - python/requirements.lock
       - python/**/*.py
   pull_request:
     paths:
       - .github/actions/setup-python/action.yml
       - .github/workflows/ci--python.yml
       - .python-version
-      - requirements.txt
-      - requirements.lock
-      - pyproject.toml
-      - python/run_unittests.sh
+      - python/requirements.txt
+      - python/requirements.lock
       - python/**/*.py
 
 permissions:
@@ -47,10 +43,8 @@ jobs:
             - .github/actions/setup-python/action.yml
             - .github/workflows/ci--python.yml
             - .python-version
-            - requirements.txt
-            - requirements.lock
-            - pyproject.toml
-            - python/run_unittests.sh
+            - python/requirements.txt
+            - python/requirements.lock
             - python/**/*.py
   flake8:
     timeout-minutes: 10
